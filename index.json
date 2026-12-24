@@ -1,3 +1,10 @@
 {
- "list": []
+ "list": [
+  {
+   "title": "Tetrominoes X",
+   "type": "launcher",
+   "file": "https://github.com/amd989/gameshell-warehouse/releases/download/tetrominoes-x/tetrominoes-x.tar.gz",
+   "shots": "https://raw.githubusercontent.com/amd989/gameshell-warehouse/master/games/tetrominoes-x/preview.png"
+  }
+ ]
 }
